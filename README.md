@@ -229,7 +229,7 @@ p.note { display: none; }
 <h2><span class="yellow">オレンジ・グラデーションの中に三日月</span></h2>
 <a href="20261213_00014.jpeg" target="_blank"><img src="20261213_00014.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
-<h2><span class="yellow">月齢は3.8日</span></h2>
+<h2><span class="yellow">月齢は2.9日</span></h2>
 <a href="20261213_00015.jpeg" target="_blank"><img src="20261213_00015.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
 <h2><span class="yellow">オレンジがどんどん濃くなって行きます</span></h2>
@@ -237,7 +237,7 @@ p.note { display: none; }
 <a href="20261213_00017.jpeg" target="_blank"><img src="20261213_00017.jpeg" alt="サンプル画像" class="responsive-media"></a>
 <a href="20261213_00018.jpeg" target="_blank"><img src="20261213_00018.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
-<h2><span class="yellow">陽が暮れると星がきれい</span></h2>
+<h2><span class="yellow">陽が暮れると星がきれい、北極星のトレース線は逆方向のミスです m(_ _)m</span></h2>
 <a href="20261213_00019.jpeg" target="_blank"><img src="20261213_00019.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
 <h2><span class="yellow">北東方向はペルセウス座やキリン座のあたりのはずですが、星座はトレースできず・・・</span></h2>
